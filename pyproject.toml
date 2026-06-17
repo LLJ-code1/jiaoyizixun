@@ -1,0 +1,11 @@
+[project]
+name = "jiaoyizixun"
+version = "0.1.0"
+description = "Investment material cards, viewpoint indexing, and weekly clearing workflow."
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+

@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local/raw source files are intentionally not committed to the public repo.
+01_*
+02_*
+03_*
+04_*
+05_*
+raw/
+原始资料/
+原始文件/
+
+# Local exports and temporary files.
+*.tmp
+*.bak
+*.log
+
